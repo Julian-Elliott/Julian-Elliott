@@ -9,10 +9,10 @@
 I'm passionate about turning raw data, both structured and unstructured, into actionable insights that genuinely help businesses thrive. With **14+ years of experience**, I specialise in data analytics, process automation, and delivering tangible business value through technology.
 
 ### Professional Highlights
-- 🏆 **£2.5M+ annual savings** through automation solutions and process optimization
-- 📈 **50% efficiency improvements** in product onboarding processes (saving 15 FTE)
-- 👥 **Technical leadership** in Blue Prism, UiPath, and data analytics mentorship
-- 🎯 **£300,000+ additional claims** recovered through systematic process improvements
+- **£2.5M+ annual savings** through automation solutions and process optimization
+- **50% efficiency improvements** in product onboarding processes (saving 15 FTE)
+- **Technical leadership** in Blue Prism, UiPath, and data analytics mentorship
+- **£300,000+ additional claims** recovered through systematic process improvements
 
 ## Technical Arsenal
 
