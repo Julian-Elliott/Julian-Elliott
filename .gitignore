@@ -4,6 +4,7 @@
 # Allow only the final CV and documentation
 !julian-elliott-cv.pdf
 !README.md
+!ds-001.png
 !.gitignore
 
 *.out# Personal configuration (users may want to keep private)
